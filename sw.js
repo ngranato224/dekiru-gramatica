@@ -1,6 +1,6 @@
 // keeps the app working without internet: the newest copy when online, the saved copy when offline
-const C='dekiru-gram-v3';
-const FILES=['./','./index.html','./manifest.webmanifest','./icon-ko-192.png','./icon-ko-512.png','./icon-ko-maskable-192.png','./icon-ko-maskable-512.png'];
+const C='dekiru-gram-v4';
+const FILES=['./','./index.html','./manifest.webmanifest','./app-ko-192.png','./app-ko-512.png','./app-ko-maskable-192.png','./app-ko-maskable-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{

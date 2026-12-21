@@ -15,25 +15,25 @@
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "icon-ko-192.png",
+      "src": "app-ko-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-ko-512.png",
+      "src": "app-ko-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-ko-maskable-192.png",
+      "src": "app-ko-maskable-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "icon-ko-maskable-512.png",
+      "src": "app-ko-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
